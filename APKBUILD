@@ -1,7 +1,7 @@
 # Based on the archived device-samsung-jackpotlte package.
-maintainer="NotAndrej <notandrej@users.noreply.github.com>"
+maintainer="NotAndrej <not_andrej@proton.me>"
 pkgname=device-samsung-jackpotlte
-pkgdesc="Samsung Galaxy A8 (2018), mainline kernel"
+pkgdesc="Samsung Galaxy A8 (2018)"
 pkgver=0.1
 pkgrel=0
 url="https://github.com/NotAndrej/linux-samsung-jackpotlte"
